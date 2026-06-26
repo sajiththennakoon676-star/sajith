@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ishara & Hasangi | Wedding Invitation</title>
+    
+    <!-- SEO & Sharing Meta Tags -->
+    <meta name="description" content="You are cordially invited to celebrate the wedding of Ishara & Hasangi.">
+    <meta property="og:title" content="Ishara & Hasangi are getting married!">
+    <meta property="og:description" content="Join us to celebrate our special day on August 03 at Green Lagoona Hotel.">
+    <meta property="og:image" content="images/photo1.png">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500&family=Montserrat:wght@400;600;900&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome & QR Code Library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <!-- Tailwind Config & Custom CSS -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        dark: '#1a1a1a',
+                        cream: '#FDFBF7',
+                        sage: '#8F9779'
+                    },
+                    fontFamily: {
+                        title: ['Montserrat', 'sans-serif'], // User preferred
+                        body: ['Inter', 'sans-serif'],     // User preferred
+                        script: ['Great Vibes', 'cursive'],
+                        serif: ['Playfair Display', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Animations & Styles */
+        body { background-color: #FDFBF7; }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 1s ease-out, transform 1s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Envelope / Intro Overlay */
+        #intro-overlay {
+            position: fixed;
+            inset: 0;
+            background: #1a1a1a;
+            z-index: 50;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transition: opacity 1s ease-in-out;
+        }
+
+        .music-btn {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(212, 175, 55, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+        }
+
+        /* Image Parallax Effect */
+        .parallax-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.40)), url('images/Increíbles ideas para las fotos de los novios en su coche de boda.jpg');
+            background-attachment: fixed;
+            background-position: center 35%;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        
+        @media (max-width: 768px) {
+            .parallax-bg {
+                background-attachment: scroll;
+                background-position: center 30%;
+            }
+        }
+
+        /* Floating Leaves/Particles (Simplified CSS version) */
+        .particle {
+            position: absolute;
+            background: rgba(212, 175, 55, 0.2);
+            border-radius: 50%;
+            animation: float up infinite linear;
+        }
+        
+        /* Custom Footer Style based on User constraints */
+        .custom-footer {
+            font-size: 8px;
+            color: gray;
+            text-align: center;
+            padding-bottom: 10px;
+        }
+
+        /* Luxury Sparkles and Breathing Border */
+        .sparkle {
+            position: absolute;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.8) 0%, rgba(212, 175, 55, 0) 70%);
+            border-radius: 50%;
+            pointer-events: none;
+            animation: float-sparkle infinite ease-in-out;
+        }
+        @keyframes float-sparkle {
+            0%, 100% { transform: translateY(0) translateX(0); opacity: 0; }
+            50% { opacity: 0.8; }
+            100% { transform: translateY(-100px) translateX(30px); opacity: 0; }
+        }
+        .breathing-border {
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            animation: border-glow 4s infinite ease-in-out;
+        }
+        @keyframes border-glow {
+            0%, 100% { border-color: rgba(212, 175, 55, 0.2); box-shadow: inset 0 0 15px rgba(212, 175, 55, 0.05), 0 0 10px rgba(212, 175, 55, 0.05); }
+            50% { border-color: rgba(212, 175, 55, 0.5); box-shadow: inset 0 0 25px rgba(212, 175, 55, 0.15), 0 0 20px rgba(212, 175, 55, 0.15); }
+        }
+    </style>
+</head>
+<body class="font-body text-dark overflow-hidden">
+
+    <!-- Audio Element (Background Music) -->
+    <audio id="bgMusic" loop>
+        <source src="music/song.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Intro Envelope Screen (Required for Audio Autoplay Policy) -->
+    <div id="intro-overlay">
+        <div class="text-center px-6">
+            <h1 class="font-script text-5xl md:text-7xl text-gold mb-6">Ishara & Hasangi</h1>
+            <p class="text-cream font-serif text-lg md:text-xl mb-12">You are invited</p>
+            <button onclick="openInvitation()" class="music-btn bg-gold text-dark font-title font-semibold px-8 py-4 rounded-full uppercase tracking-widest transition hover:bg-white">
+                Open Invitation & Play Music
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Content (Hidden initially to prevent scrolling before opening) -->
+    <main id="main-content" class="h-screen overflow-y-auto hidden">
+        
+        <!-- Floating Music Toggle -->
+        <button onclick="toggleMusic()" id="musicToggleBtn" class="fixed bottom-6 right-6 z-40 bg-white/80 backdrop-blur p-4 rounded-full shadow-lg text-gold hover:text-dark transition">
+            <i class="fas fa-music"></i>
+        </button>
+
+        <!-- Hero Section -->
+        <header class="relative h-screen overflow-hidden flex items-center justify-center p-4 md:p-8 parallax-bg">
+            
+            <!-- Luxury Gold Inner Breathing Border Frame -->
+            <div class="absolute inset-4 md:inset-6 breathing-border pointer-events-none z-20 rounded-[20px]"></div>
+
+            <!-- Elegant Gold Corner Ornaments -->
+            <!-- Top Left -->
+            <svg class="absolute top-8 left-8 w-12 h-12 text-gold/40 pointer-events-none z-20" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M0,0 H60 M0,0 V60 M0,0 L40,40 M15,15 H35 M15,15 V35" />
+            </svg>
+            <!-- Top Right -->
+            <svg class="absolute top-8 right-8 w-12 h-12 text-gold/40 pointer-events-none z-20 transform rotate-90" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M0,0 H60 M0,0 V60 M0,0 L40,40 M15,15 H35 M15,15 V35" />
+            </svg>
+            <!-- Bottom Left -->
+            <svg class="absolute bottom-8 left-8 w-12 h-12 text-gold/40 pointer-events-none z-20 transform -rotate-90" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M0,0 H60 M0,0 V60 M0,0 L40,40 M15,15 H35 M15,15 V35" />
+            </svg>
+            <!-- Bottom Right -->
+            <svg class="absolute bottom-8 right-8 w-12 h-12 text-gold/40 pointer-events-none z-20 transform rotate-180" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M0,0 H60 M0,0 V60 M0,0 L40,40 M15,15 H35 M15,15 V35" />
+            </svg>
+
+            <!-- Soft Glowing Gold Particles -->
+            <div class="absolute inset-0 overflow-hidden pointer-events-none z-10 opacity-70">
+                <div class="sparkle w-2 h-2" style="top: 20%; left: 15%; animation-delay: 0s; animation-duration: 5s;"></div>
+                <div class="sparkle w-3 h-3" style="top: 40%; left: 85%; animation-delay: 1.5s; animation-duration: 7s;"></div>
+                <div class="sparkle w-1.5 h-1.5" style="top: 70%; left: 20%; animation-delay: 0.5s; animation-duration: 6s;"></div>
+                <div class="sparkle w-2.5 h-2.5" style="top: 80%; left: 80%; animation-delay: 2.2s; animation-duration: 8s;"></div>
+                <div class="sparkle w-2 h-2" style="top: 15%; left: 55%; animation-delay: 3s; animation-duration: 6.5s;"></div>
+                <div class="sparkle w-1.5 h-1.5" style="top: 60%; left: 45%; animation-delay: 1.8s; animation-duration: 5.5s;"></div>
+            </div>
+
+            <!-- Content Container -->
+            <div class="relative z-10 max-w-4xl mx-auto h-full flex flex-col justify-center items-center px-4">
+                <div class="text-center flex flex-col justify-center items-center fade-in">
+                    <p class="font-title tracking-[0.3em] text-gold uppercase text-xs md:text-sm mb-4 font-semibold">We're getting married</p>
+                    <h1 class="font-script text-6xl md:text-8xl text-white drop-shadow-lg mb-6 leading-tight">
+                        Ishara & Hasangi
+                    </h1>
+                    <div class="w-16 h-[1px] bg-gold my-4 mx-auto"></div>
+                    <p class="font-serif text-lg md:text-2xl text-cream tracking-wide mb-6">August 03, 2026</p>
+                    <p class="font-body text-xs md:text-sm text-gold/70 tracking-widest uppercase mb-6">Green Lagoona Hotel • Ambalanthota</p>
+                    
+                    <!-- Simple decorative classic wedding car SVG -->
+                    <div class="mt-2">
+                        <svg class="w-16 h-8 text-gold/50 mx-auto" viewBox="0 0 100 50" fill="currentColor">
+                            <path d="M10,35 L20,35 C20,30 25,25 30,25 C35,25 40,30 40,35 L70,35 C70,30 75,25 80,25 C85,25 90,30 90,35 L95,35 L95,30 C95,28 92,26 88,25 C86,22 80,18 70,18 C65,18 60,15 50,15 C45,15 35,18 25,20 C18,22 12,25 10,28 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="30" cy="35" r="6" fill="currentColor"/>
+                            <circle cx="30" cy="35" r="3" fill="#2c2518"/>
+                            <circle cx="80" cy="35" r="6" fill="currentColor"/>
+                            <circle cx="80" cy="35" r="3" fill="#2c2518"/>
+                            <path d="M32,22 L45,18 L50,18 L58,22 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dynamic Guest Welcome Section -->
+        <section class="py-20 bg-cream text-center px-4">
+            <div class="max-w-3xl mx-auto fade-in">
+                <i class="fas fa-envelope-open-text text-4xl text-gold mb-6"></i>
+                
+                <!-- This container will be updated via JavaScript -->
+                <div id="dynamic-greeting-container" class="bg-white p-8 md:p-12 rounded-2xl shadow-xl border border-gold/20 relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-gold to-transparent"></div>
+                    
+                    <h2 class="font-serif text-2xl md:text-4xl mb-6 text-dark" id="welcome-en">
+                        Dear <span class="guest-name-display font-bold text-gold">Guest</span>,<br>
+                        You are cordially invited to celebrate the wedding of Ishara & Hasangi.
+                    </h2>
+                    
+                    <div class="w-16 h-[1px] bg-gold mx-auto my-6"></div>
+                    
+                    <h2 class="font-serif text-xl md:text-2xl mb-2 text-gray-700" id="welcome-si">
+                        ආදරණීය <span class="guest-name-display font-bold text-gold">Guest</span>,<br>
+                        Ishara සහ Hasangi ගේ විවාහ මංගල්‍යය සඳහා ඔබට සුහද ආරාධනයක්.
+                    </h2>
+                </div>
+            </div>
+        </section>
+
+        <!-- Event Details & Map -->
+        <section class="py-20 bg-white px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="font-title font-black text-3xl md:text-5xl uppercase tracking-wider text-dark">When & Where</h2>
+                    <div class="w-24 h-1 bg-gold mx-auto mt-4"></div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <!-- Details -->
+                    <div class="space-y-8 fade-in text-center md:text-left md:pl-12">
+                        <div class="flex flex-col md:flex-row items-center md:items-start gap-4">
+                            <div class="w-12 h-12 rounded-full bg-gold/10 flex items-center justify-center text-gold shrink-0">
+                                <i class="far fa-calendar-alt text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-title font-bold text-xl uppercase mb-1">The Date</h3>
+                                <p class="font-serif text-gray-600 text-lg">August 03, 2026<br>Monday</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex flex-col md:flex-row items-center md:items-start gap-4">
+                            <div class="w-12 h-12 rounded-full bg-gold/10 flex items-center justify-center text-gold shrink-0">
+                                <i class="far fa-clock text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-title font-bold text-xl uppercase mb-1">The Time</h3>
+                                <p class="font-serif text-gray-600 text-lg">Morning Ceremony<br>8:30 AM Onwards</p>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col md:flex-row items-center md:items-start gap-4">
+                            <div class="w-12 h-12 rounded-full bg-gold/10 flex items-center justify-center text-gold shrink-0">
+                                <i class="fas fa-map-marker-alt text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-title font-bold text-xl uppercase mb-1">The Venue</h3>
+                                <p class="font-serif text-gray-600 text-lg">Green Lagoona Hotel<br>Ambalanthota, Sri Lanka</p>
+                                <a href="https://maps.google.com/?q=Green+Lagoona+Hotel,+Ambalanthota" target="_blank" class="inline-block mt-2 text-gold hover:text-dark font-medium transition text-sm uppercase tracking-wide border-b border-gold pb-1">Get Directions</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map -->
+                    <div class="fade-in">
+                        <div class="rounded-2xl overflow-hidden shadow-xl border-4 border-white">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3968.109315053151!2d81.015!3d6.123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMDcnMjIuOCJOIDgxwrAwMCc1NC4wIkU!5e0!3m2!1sen!2slk!4v1620000000000!5m2!1sen!2slk" 
+                                width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Countdown Timer -->
+        <section class="py-20 bg-dark text-white text-center px-4 relative overflow-hidden">
+            <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/stardust.png')]"></div>
+            <div class="relative z-10 max-w-4xl mx-auto fade-in">
+                <h2 class="font-script text-4xl md:text-5xl text-gold mb-10">Waiting for the Big Day</h2>
+                
+                <div class="grid grid-cols-4 gap-2 md:gap-6 font-title">
+                    <div class="bg-white/10 backdrop-blur rounded-xl p-4 md:p-6 border border-white/20">
+                        <span id="days" class="block text-3xl md:text-6xl font-black text-gold">00</span>
+                        <span class="text-xs md:text-sm uppercase tracking-widest mt-2 block">Days</span>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur rounded-xl p-4 md:p-6 border border-white/20">
+                        <span id="hours" class="block text-3xl md:text-6xl font-black text-gold">00</span>
+                        <span class="text-xs md:text-sm uppercase tracking-widest mt-2 block">Hours</span>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur rounded-xl p-4 md:p-6 border border-white/20">
+                        <span id="minutes" class="block text-3xl md:text-6xl font-black text-gold">00</span>
+                        <span class="text-xs md:text-sm uppercase tracking-widest mt-2 block">Mins</span>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur rounded-xl p-4 md:p-6 border border-white/20">
+                        <span id="seconds" class="block text-3xl md:text-6xl font-black text-gold">00</span>
+                        <span class="text-xs md:text-sm uppercase tracking-widest mt-2 block">Secs</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Story -->
+        <section class="py-20 bg-cream px-4">
+            <div class="max-w-4xl mx-auto text-center fade-in">
+                <h2 class="font-title font-black text-3xl md:text-5xl uppercase tracking-wider text-dark mb-6">Our Story</h2>
+                <div class="w-24 h-1 bg-gold mx-auto mb-10"></div>
+                <p class="font-serif text-lg md:text-xl text-gray-700 leading-relaxed">
+                    Every love story is beautiful, but ours is our favorite. From our first meeting to a beautiful proposal, the journey has been magical. We can't wait to start the next chapter of our lives together with our favorite people by our side.
+                </p>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <!-- Gallery -->
+        <section id="gallery-section" class="py-24 bg-cream px-6 md:px-12">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="font-title font-black text-3xl md:text-5xl uppercase tracking-wider text-dark">Our Memories</h2>
+                    <p class="font-serif text-gray-500 italic mt-2">Every picture tells a chapter of our love story.</p>
+                    <div class="w-24 h-1 bg-gold mx-auto mt-4"></div>
+                </div>
+
+                <!-- Responsive Masonry Layout -->
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+                    <!-- Featured Image (Image 1) -->
+                    <div class="md:col-span-7 lg:col-span-8 fade-in">
+                        <div class="group relative overflow-hidden rounded-[24px] bg-white p-3 shadow-[0_15px_50px_-15px_rgba(0,0,0,0.08)] border border-gold/10 transition-all duration-500 hover:shadow-[0_20px_60px_-10px_rgba(212,175,55,0.15)] cursor-pointer" onclick="openLightbox(0)">
+                            <div class="overflow-hidden rounded-[16px] bg-gray-50">
+                                <img src="images/photo1.png" alt="Indoor portrait under golden chandelier" class="w-full h-auto block transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105" loading="lazy">
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-[24px] flex items-end p-8">
+                                <div class="text-white">
+                                    <p class="font-title uppercase tracking-widest text-xs text-gold mb-1">Featured Portrait</p>
+                                    <h3 class="font-serif text-lg">Under the Golden Chandelier</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Secondary Images Grid (Image 2, 3 & 4) -->
+                    <div class="md:col-span-5 lg:col-span-4 grid grid-cols-2 md:grid-cols-1 gap-8">
+                        <!-- Image 2 -->
+                        <div class="fade-in">
+                            <div class="group relative overflow-hidden rounded-[24px] bg-white p-3 shadow-[0_15px_50px_-15px_rgba(0,0,0,0.08)] border border-gold/10 transition-all duration-500 hover:shadow-[0_20px_60px_-10px_rgba(212,175,55,0.15)] cursor-pointer" onclick="openLightbox(1)">
+                                <div class="overflow-hidden rounded-[16px] bg-gray-50">
+                                    <img src="images/photo2.png" alt="Couple in front of floral wall" class="w-full h-auto block transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105" loading="lazy">
+                                </div>
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-[24px] flex items-end p-6">
+                                    <div class="text-white">
+                                        <p class="font-title uppercase tracking-widest text-xs text-gold mb-1">The Couple</p>
+                                        <h3 class="font-serif text-base">Before the Floral Wall</h3>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Image 3 -->
+                        <div class="fade-in">
+                            <div class="group relative overflow-hidden rounded-[24px] bg-white p-3 shadow-[0_15px_50px_-15px_rgba(0,0,0,0.08)] border border-gold/10 transition-all duration-500 hover:shadow-[0_20px_60px_-10px_rgba(212,175,55,0.15)] cursor-pointer" onclick="openLightbox(2)">
+                                <div class="overflow-hidden rounded-[16px] bg-gray-50">
+                                    <img src="images/photo3.png" alt="Outdoor portrait with bouquet" class="w-full h-auto block transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105" loading="lazy">
+                                </div>
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-[24px] flex items-end p-6">
+                                    <div class="text-white">
+                                        <p class="font-title uppercase tracking-widest text-xs text-gold mb-1">Moment in Nature</p>
+                                        <h3 class="font-serif text-base">Outdoor with Bouquet</h3>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Image 4 -->
+                        <div class="fade-in col-span-2 md:col-span-1">
+                            <div class="group relative overflow-hidden rounded-[24px] bg-white p-3 shadow-[0_15px_50px_-15px_rgba(0,0,0,0.08)] border border-gold/10 transition-all duration-500 hover:shadow-[0_20px_60px_-10px_rgba(212,175,55,0.15)] cursor-pointer" onclick="openLightbox(3)">
+                                <div class="overflow-hidden rounded-[16px] bg-gray-50">
+                                    <img src="images/1 Juego de Decoraciones para Coche de Boda, Arreglo de Rosas Rosadas Artificiales para Coche.jpg" alt="Luxury wedding car decorations" class="w-full h-auto block transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105" loading="lazy">
+                                </div>
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-[24px] flex items-end p-6">
+                                    <div class="text-white">
+                                        <p class="font-title uppercase tracking-widest text-xs text-gold mb-1">Wedding Car</p>
+                                        <h3 class="font-serif text-base">Elegant Car Decorations</h3>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fullscreen Lightbox Markup -->
+            <div id="gallery-lightbox" class="fixed inset-0 z-50 bg-black/90 backdrop-blur-md opacity-0 pointer-events-none transition-opacity duration-300 flex flex-col justify-between py-6 px-4 md:px-8">
+                <!-- Lightbox Top Controls -->
+                <div class="flex justify-between items-center w-full max-w-6xl mx-auto z-10">
+                    <span id="lightbox-counter" class="text-white/70 font-title text-sm tracking-widest uppercase">1 / 4</span>
+                    <button onclick="closeLightbox()" class="w-12 h-12 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-all duration-300 focus:outline-none" aria-label="Close Lightbox">
+                        <i class="fas fa-times text-xl"></i>
+                    </button>
+                </div>
+
+                <!-- Lightbox Content Area -->
+                <div class="relative flex items-center justify-center flex-grow w-full max-w-5xl mx-auto my-4 overflow-hidden">
+                    <!-- Left Arrow Button -->
+                    <button onclick="prevLightboxImage()" class="absolute left-2 md:left-4 z-10 w-12 h-12 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-all duration-300 focus:outline-none" aria-label="Previous Image">
+                        <i class="fas fa-chevron-left text-lg"></i>
+                    </button>
+
+                    <!-- Image Display (Fades in/out smoothly) -->
+                    <div class="relative w-full h-full flex items-center justify-center select-none">
+                        <img id="lightbox-img" src="" alt="Zoomed View" class="max-h-[70vh] max-w-[85vw] md:max-h-[80vh] md:max-w-[70vw] object-contain rounded-lg shadow-2xl opacity-0 transition-opacity duration-300 pointer-events-none">
+                    </div>
+
+                    <!-- Right Arrow Button -->
+                    <button onclick="nextLightboxImage()" class="absolute right-2 md:right-4 z-10 w-12 h-12 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-all duration-300 focus:outline-none" aria-label="Next Image">
+                        <i class="fas fa-chevron-right text-lg"></i>
+                    </button>
+                </div>
+
+                <!-- Lightbox Caption -->
+                <div class="text-center w-full max-w-6xl mx-auto z-10 pb-2">
+                    <p id="lightbox-caption" class="font-serif text-white/90 text-lg md:text-xl drop-shadow-md"></p>
+                </div>
+            </div>
+
+            <!-- Lightbox Functionality & Premium Animation Scripts -->
+            <script>
+                const galleryImages = [
+                    {
+                        src: 'images/photo1.png',
+                        alt: 'Indoor portrait under golden chandelier',
+                        caption: 'Indoor portrait under the golden chandelier'
+                    },
+                    {
+                        src: 'images/photo2.png',
+                        alt: 'Couple in front of floral wall',
+                        caption: 'Couple standing in front of the floral wall'
+                    },
+                    {
+                        src: 'images/photo3.png',
+                        alt: 'Outdoor portrait with bouquet',
+                        caption: 'Outdoor portrait with bouquet'
+                    },
+                    {
+                        src: 'images/1 Juego de Decoraciones para Coche de Boda, Arreglo de Rosas Rosadas Artificiales para Coche.jpg',
+                        alt: 'Elegant wedding car decorations',
+                        caption: 'Elegant wedding car decorations'
+                    }
+                ];
+
+                let currentImgIndex = 0;
+                const lightboxEl = document.getElementById('gallery-lightbox');
+                const lightboxImgEl = document.getElementById('lightbox-img');
+                const lightboxCaptionEl = document.getElementById('lightbox-caption');
+                const lightboxCounterEl = document.getElementById('lightbox-counter');
+                const mainContentWrapper = document.getElementById('main-content');
+
+                function openLightbox(index) {
+                    currentImgIndex = index;
+                    updateLightboxContent();
+                    lightboxEl.classList.remove('pointer-events-none', 'opacity-0');
+                    
+                    // Lock background scroll (the main scrolling wrapper is #main-content)
+                    if (mainContentWrapper) {
+                        mainContentWrapper.classList.add('overflow-hidden');
+                    }
+                }
+
+                function closeLightbox() {
+                    lightboxEl.classList.add('pointer-events-none', 'opacity-0');
+                    lightboxImgEl.classList.add('opacity-0');
+                    
+                    // Unlock background scroll
+                    if (mainContentWrapper) {
+                        mainContentWrapper.classList.remove('overflow-hidden');
+                    }
+                }
+
+                function updateLightboxContent() {
+                    const imgData = galleryImages[currentImgIndex];
+                    
+                    // Fade out current image
+                    lightboxImgEl.classList.add('opacity-0');
+                    
+                    setTimeout(() => {
+                        // Bind onload listener first to prevent race condition
+                        lightboxImgEl.onload = () => {
+                            lightboxImgEl.classList.remove('opacity-0');
+                        };
+                        
+                        // Set attributes
+                        lightboxImgEl.src = imgData.src;
+                        lightboxImgEl.alt = imgData.alt;
+                        lightboxCaptionEl.textContent = imgData.caption;
+                        lightboxCounterEl.textContent = `${currentImgIndex + 1} / ${galleryImages.length}`;
+                        
+                        // Fallback if image was cached and loaded instantly
+                        if (lightboxImgEl.complete) {
+                            lightboxImgEl.classList.remove('opacity-0');
+                        }
+                    }, 150);
+                }
+
+                function nextLightboxImage() {
+                    currentImgIndex = (currentImgIndex + 1) % galleryImages.length;
+                    updateLightboxContent();
+                }
+
+                function prevLightboxImage() {
+                    currentImgIndex = (currentImgIndex - 1 + galleryImages.length) % galleryImages.length;
+                    updateLightboxContent();
+                }
+
+                // Keyboard Navigation Support
+                document.addEventListener('keydown', (e) => {
+                    if (lightboxEl && !lightboxEl.classList.contains('opacity-0')) {
+                        if (e.key === 'Escape') {
+                            closeLightbox();
+                        } else if (e.key === 'ArrowRight') {
+                            nextLightboxImage();
+                        } else if (e.key === 'ArrowLeft') {
+                            prevLightboxImage();
+                        }
+                    }
+                });
+
+                // Swipe Gesture Support on Mobile
+                let touchStartX = 0;
+                let touchStartY = 0;
+                let touchEndX = 0;
+                let touchEndY = 0;
+
+                lightboxEl.addEventListener('touchstart', (e) => {
+                    touchStartX = e.changedTouches[0].screenX;
+                    touchStartY = e.changedTouches[0].screenY;
+                }, { passive: true });
+
+                lightboxEl.addEventListener('touchend', (e) => {
+                    touchEndX = e.changedTouches[0].screenX;
+                    touchEndY = e.changedTouches[0].screenY;
+                    handleSwipeGesture();
+                }, { passive: true });
+
+                function handleSwipeGesture() {
+                    const diffX = touchEndX - touchStartX;
+                    const diffY = touchEndY - touchStartY;
+                    
+                    // Determine swipe direction: horizontal vs vertical
+                    if (Math.abs(diffX) > Math.abs(diffY)) {
+                        if (Math.abs(diffX) > 50) {
+                            if (diffX > 0) {
+                                prevLightboxImage(); // Swipe right -> Previous Image
+                            } else {
+                                nextLightboxImage(); // Swipe left -> Next Image
+                            }
+                        }
+                    } else {
+                        if (Math.abs(diffY) > 80 && diffY > 0) {
+                            closeLightbox(); // Swipe down -> Close Lightbox
+                        }
+                    }
+                }
+
+                // Falling Petals Animation for Luxury Wedding Feel
+                function startPetals() {
+                    const styleSheet = document.createElement("style");
+                    styleSheet.type = "text/css";
+                    styleSheet.innerText = `
+                        .petal-container {
+                            position: fixed;
+                            top: 0;
+                            left: 0;
+                            width: 100%;
+                            height: 100%;
+                            pointer-events: none;
+                            z-index: 5;
+                            overflow: hidden;
+                        }
+                        .petal {
+                            position: absolute;
+                            background: radial-gradient(circle, rgba(212,175,55,0.4) 0%, rgba(212,175,55,0.1) 80%);
+                            border-radius: 150% 0 150% 150%;
+                            pointer-events: none;
+                            animation: petal-fall linear infinite;
+                        }
+                        @keyframes petal-fall {
+                            0% {
+                                transform: translateY(-50px) rotate(0deg) scale(0.6);
+                                opacity: 0;
+                            }
+                            10% {
+                                opacity: 1;
+                            }
+                            90% {
+                                opacity: 1;
+                            }
+                            100% {
+                                transform: translateY(105vh) rotate(360deg) scale(1);
+                                opacity: 0;
+                            }
+                        }
+                    `;
+                    document.head.appendChild(styleSheet);
+
+                    const container = document.createElement('div');
+                    container.className = 'petal-container';
+                    document.body.appendChild(container);
+
+                    const petalColors = [
+                        'radial-gradient(circle, rgba(212,175,55,0.5) 0%, rgba(212,175,55,0.1) 80%)', // Gold
+                        'radial-gradient(circle, rgba(244,143,177,0.5) 0%, rgba(244,143,177,0.1) 80%)'  // Pink
+                    ];
+
+                    function spawnPetal() {
+                        if (mainContentWrapper && mainContentWrapper.classList.contains('hidden')) return;
+                        
+                        const petal = document.createElement('div');
+                        petal.className = 'petal';
+                        
+                        const size = Math.random() * 16 + 10; // 10px to 26px
+                        const left = Math.random() * 100; // 0% to 100%
+                        const duration = Math.random() * 8 + 6; // 6s to 14s
+                        const delay = Math.random() * 5;
+                        const rotation = Math.random() * 360;
+                        const color = petalColors[Math.floor(Math.random() * petalColors.length)];
+
+                        petal.style.width = `${size}px`;
+                        petal.style.height = `${size}px`;
+                        petal.style.left = `${left}%`;
+                        petal.style.top = `-30px`;
+                        petal.style.background = color;
+                        petal.style.animationDuration = `${duration}s`;
+                        petal.style.animationDelay = `${delay}s`;
+                        petal.style.transform = `rotate(${rotation}deg)`;
+
+                        container.appendChild(petal);
+
+                        // Remove element after animation ends
+                        setTimeout(() => {
+                            petal.remove();
+                        }, (duration + delay) * 1000);
+                    }
+
+                    // Pre-populate some petals so they are already on screen when opening
+                    for (let i = 0; i < 15; i++) {
+                        spawnPetal();
+                    }
+
+                    // Keep spawning petals
+                    setInterval(spawnPetal, 600);
+                }
+
+                // Listen to main-content visibility change to trigger petals
+                const mainObserver = new MutationObserver((mutations) => {
+                    mutations.forEach((mutation) => {
+                        if (mutation.attributeName === 'class') {
+                            const isHidden = mainContentWrapper.classList.contains('hidden');
+                            if (!isHidden) {
+                                startPetals();
+                                mainObserver.disconnect();
+                            }
+                        }
+                    });
+                });
+                if (mainContentWrapper) {
+                    mainObserver.observe(mainContentWrapper, { attributes: true });
+                }
+            </script>
+        </section>
+
+        <!-- RSVP Form Section -->
+        <section id="rsvp-section" class="py-20 bg-white px-4">
+            <div class="max-w-2xl mx-auto fade-in">
+                <div class="text-center mb-10">
+                    <h2 class="font-title font-black text-3xl md:text-5xl uppercase tracking-wider text-dark mb-4">Are you attending?</h2>
+                    <p class="font-serif text-gray-500">Please respond by July 15, 2026</p>
+                </div>
+
+                <form id="rsvpForm" class="space-y-6 bg-cream p-8 md:p-10 rounded-2xl shadow-lg border border-gray-100" onsubmit="submitRSVP(event)">
+                    <div>
+                        <label class="block font-title font-semibold text-sm uppercase mb-2 text-dark">Full Name</label>
+                        <!-- ID 'rsvp-name' is targeted by JS to auto-fill -->
+                        <input type="text" id="rsvp-name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent outline-none transition font-body">
+                    </div>
+
+                    <div>
+                        <label class="block font-title font-semibold text-sm uppercase mb-2 text-dark">Will you attend?</label>
+                        <select required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent outline-none transition font-body bg-white">
+                            <option value="">Please Select</option>
+                            <option value="yes">Joyfully Accepts</option>
+                            <option value="no">Regretfully Declines</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block font-title font-semibold text-sm uppercase mb-2 text-dark">Number of Guests</label>
+                        <input type="number" min="1" max="10" placeholder="1" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent outline-none transition font-body">
+                    </div>
+                    
+                    <div>
+                        <label class="block font-title font-semibold text-sm uppercase mb-2 text-dark">Leave a Wish</label>
+                        <textarea rows="3" placeholder="Write your wishes for the couple..." class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent outline-none transition font-body"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full bg-dark hover:bg-gold text-white font-title font-bold uppercase tracking-widest py-4 rounded-lg transition duration-300">
+                        Send RSVP
+                    </button>
+                    
+                    <!-- Success Message -->
+                    <div id="rsvp-success" class="hidden text-center text-green-600 font-semibold mt-4">
+                        Thank you! Your RSVP has been received.
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Dynamic Link Generator (For the Couple / Admin) -->
+        <!-- In a real world scenario, you might hide this behind a password or put it on a separate page. 
+             Kept here as requested for the demonstration of creating unique links. -->
+        <section class="py-16 bg-sage/10 border-t border-sage/20 px-4 mt-10">
+            <div class="max-w-3xl mx-auto text-center fade-in">
+                <h3 class="font-title font-bold text-xl uppercase tracking-widest text-dark mb-4"><i class="fas fa-link text-gold mr-2"></i> Share Invitation</h3>
+                <p class="font-body text-sm text-gray-600 mb-8">Type a guest name below to generate their personalized invitation link and QR Code.</p>
+                
+                <div class="flex flex-col md:flex-row gap-4 justify-center items-center mb-8">
+                    <input type="text" id="generator-name" placeholder="Enter Guest Name (e.g. Sajith Thennakoon)" class="w-full md:w-96 px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-sage outline-none font-body">
+                    <button onclick="generateLink()" class="w-full md:w-auto bg-sage hover:bg-dark text-white font-title font-bold uppercase py-3 px-6 rounded-lg transition">
+                        Generate
+                    </button>
+                </div>
+
+                <!-- Results Output -->
+                <div id="generator-result" class="hidden bg-white p-6 rounded-xl shadow-md border border-gray-100">
+                    <p class="text-sm font-semibold mb-2">Personalized URL:</p>
+                    <div class="flex items-center gap-2 mb-6">
+                        <input type="text" id="generated-url" readonly class="w-full bg-gray-50 px-3 py-2 text-sm border border-gray-200 rounded text-gray-500 font-mono">
+                        <button onclick="copyLink()" class="bg-gray-200 hover:bg-gray-300 p-2 rounded transition text-dark" title="Copy Link">
+                            <i class="fas fa-copy"></i>
+                        </button>
+                    </div>
+
+                    <div class="flex flex-col md:flex-row items-center justify-center gap-8">
+                        <div class="flex flex-col items-center">
+                            <p class="text-sm font-semibold mb-2">QR Code:</p>
+                            <div id="qrcode" class="p-2 bg-white border border-gray-200 rounded"></div>
+                        </div>
+                        
+                        <div class="flex flex-col items-center gap-4">
+                            <p class="text-sm font-semibold mb-2">Share via:</p>
+                            <button onclick="shareWhatsApp()" class="flex items-center gap-2 bg-[#25D366] hover:bg-[#128C7E] text-white px-6 py-3 rounded-full font-bold transition">
+                                <i class="fab fa-whatsapp text-xl"></i> WhatsApp Share
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-dark text-white py-10 text-center relative">
+            <h2 class="font-script text-4xl text-gold mb-4">Ishara & Hasangi</h2>
+            <p class="font-serif text-sm text-gray-400 mb-10">We look forward to celebrating with you.</p>
+            
+            <!-- User requested specific footer formatting -->
+            <div class="custom-footer mt-10">
+                Sajith Thennakoon | June 14, 2026
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Core Logic Scripts -->
+    <script>
+        /* --------------------------------------------------------
+         1. Dynamic Guest Recognition System
+         -------------------------------------------------------- */
+        document.addEventListener("DOMContentLoaded", () => {
+            // Get the URL parameters
+            const urlParams = new URLSearchParams(window.location.search);
+            const guestParam = urlParams.get('guest');
+
+            // If a guest name exists in the URL
+            if (guestParam) {
+                // Decode URI component replaces '%20' with spaces safely
+                const decodedName = decodeURIComponent(guestParam);
+                
+                // Update Welcome Messages
+                const displayElements = document.querySelectorAll('.guest-name-display');
+                displayElements.forEach(el => {
+                    el.textContent = decodedName;
+                });
+
+                // Auto-fill RSVP form
+                const rsvpInput = document.getElementById('rsvp-name');
+                if (rsvpInput) {
+                    rsvpInput.value = decodedName;
+                    // Make it readonly so they don't change their name accidentally
+                    rsvpInput.readOnly = true; 
+                    rsvpInput.classList.add('bg-gray-100', 'cursor-not-allowed');
+                }
+            } else {
+                // Fallback if no guest parameter is provided
+                document.getElementById('welcome-en').innerHTML = "Welcome to the wedding celebration of Ishara & Hasangi.";
+                document.getElementById('welcome-si').innerHTML = "Ishara සහ Hasangi ගේ විවාහ මංගල්‍යය සඳහා ඔබට සුහද ආරාධනයක්.";
+            }
+
+            // Init intersection observer for scroll animations
+            initScrollAnimations();
+        });
+
+        /* --------------------------------------------------------
+         2. Invitation Link & QR Generator System
+         -------------------------------------------------------- */
+        let qrcode = null;
+
+        function generateLink() {
+            const inputName = document.getElementById('generator-name').value.trim();
+            if (!inputName) {
+                alert("Please enter a guest name.");
+                return;
+            }
+
+            // Encode the name for URL safety (replaces spaces with %20)
+            const encodedName = encodeURIComponent(inputName);
+            
+            // Get base URL without existing parameters
+            const baseUrl = window.location.origin + window.location.pathname;
+            const finalUrl = `${baseUrl}?guest=${encodedName}`;
+
+            // Show results container
+            document.getElementById('generator-result').classList.remove('hidden');
+            
+            // Set URL to input
+            document.getElementById('generated-url').value = finalUrl;
+
+            // Generate QR Code
+            const qrContainer = document.getElementById('qrcode');
+            qrContainer.innerHTML = ''; // Clear previous
+            qrcode = new QRCode(qrContainer, {
+                text: finalUrl,
+                width: 150,
+                height: 150,
+                colorDark : "#1a1a1a",
+                colorLight : "#ffffff",
+                correctLevel : QRCode.CorrectLevel.H
+            });
+        }
+
+        function copyLink() {
+            const urlInput = document.getElementById('generated-url');
+            urlInput.select();
+            urlInput.setSelectionRange(0, 99999); // For mobile devices
+            
+            // Fallback for copy command in restricted environments (like iframes)
+            try {
+                document.execCommand('copy');
+                alert("Invitation link copied to clipboard!");
+            } catch (err) {
+                console.error('Failed to copy', err);
+            }
+        }
+
+        function shareWhatsApp() {
+            const finalUrl = document.getElementById('generated-url').value;
+            const guestName = document.getElementById('generator-name').value.trim();
+            
+            const message = `Dear ${guestName},\n\nYou are cordially invited to celebrate the wedding of Ishara & Hasangi. Please view your personalized invitation and RSVP here:\n\n${finalUrl}`;
+            const whatsappUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(message)}`;
+            
+            window.open(whatsappUrl, '_blank');
+        }
+
+        /* --------------------------------------------------------
+         3. UI & Experience Controls (Music, Scroll, Countdown)
+         -------------------------------------------------------- */
+        
+        const audio = document.getElementById('bgMusic');
+        let isPlaying = false;
+
+        function openInvitation() {
+            // Hide overlay, show main content
+            document.getElementById('intro-overlay').style.opacity = '0';
+            setTimeout(() => {
+                document.getElementById('intro-overlay').style.display = 'none';
+                const mainContent = document.getElementById('main-content');
+                mainContent.classList.remove('hidden');
+                // Allow body to scroll
+                document.body.classList.remove('overflow-hidden');
+            }, 1000);
+
+            // Attempt to play music
+            audio.play().then(() => {
+                isPlaying = true;
+                updateMusicIcon();
+            }).catch(e => console.log("Audio autoplay prevented by browser:", e));
+        }
+
+        function toggleMusic() {
+            if (isPlaying) {
+                audio.pause();
+            } else {
+                audio.play();
+            }
+            isPlaying = !isPlaying;
+            updateMusicIcon();
+        }
+
+        function updateMusicIcon() {
+            const icon = document.querySelector('#musicToggleBtn i');
+            if (isPlaying) {
+                icon.classList.remove('fa-music', 'text-gray-400');
+                icon.classList.add('fa-pause', 'text-gold');
+            } else {
+                icon.classList.remove('fa-pause', 'text-gold');
+                icon.classList.add('fa-music', 'text-gray-400');
+            }
+        }
+
+        // Scroll Animations using Intersection Observer
+        function initScrollAnimations() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.fade-in').forEach((el) => {
+                observer.observe(el);
+            });
+        }
+
+        // Countdown Timer Logic
+        // Set date to August 03, 2026 08:30:00
+        const countDownDate = new Date("Aug 3, 2026 08:30:00").getTime();
+
+        const x = setInterval(function() {
+            const now = new Date().getTime();
+            const distance = countDownDate - now;
+
+            if (distance < 0) {
+                clearInterval(x);
+                document.getElementById("days").innerHTML = "00";
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            // Add leading zeros
+            document.getElementById("days").innerHTML = days < 10 ? "0" + days : days;
+            document.getElementById("hours").innerHTML = hours < 10 ? "0" + hours : hours;
+            document.getElementById("minutes").innerHTML = minutes < 10 ? "0" + minutes : minutes;
+            document.getElementById("seconds").innerHTML = seconds < 10 ? "0" + seconds : seconds;
+            
+        }, 1000);
+
+        // Simple form handling
+        function submitRSVP(e) {
+            e.preventDefault();
+            // In a real app, you would POST this to a server/database.
+            // For now, show UI success.
+            const btn = e.target.querySelector('button[type="submit"]');
+            btn.innerHTML = "<i class='fas fa-check'></i> Sent!";
+            btn.classList.replace('bg-dark', 'bg-green-600');
+            document.getElementById('rsvp-success').classList.remove('hidden');
+        }
+
+    </script>
+</body>
+</html>
